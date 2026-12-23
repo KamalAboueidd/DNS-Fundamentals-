@@ -1,0 +1,222 @@
+[
+  {
+    "q": "What is DNS propagation commonly used to describe?",
+    "options": [
+      "The time needed to register a domain",
+      "The time it takes for DNS changes to become visible to different DNS resolvers and users",
+      "The speed of a website's server",
+      "The process of deleting DNS records"
+    ],
+    "answer": 1,
+    "explanation": "DNS propagation describes the time DNS changes take to become visible to different resolvers and users."
+  },
+  {
+    "q": "What may happen even after you update a DNS record?",
+    "options": [
+      "Every user must immediately reach the new server",
+      "The old record disappears from every cache instantly",
+      "Your website may still point to the old server for a while",
+      "The domain stops working permanently"
+    ],
+    "answer": 2,
+    "explanation": "A website may still point to the old server after a record update."
+  },
+  {
+    "q": "When you update a DNS record, where is the new information stored?",
+    "options": [
+      "In every user's cache at once",
+      "Only in the old server",
+      "In the negative cache",
+      "With the authoritative DNS provider"
+    ],
+    "answer": 3,
+    "explanation": "The authoritative DNS provider stores the new information when a record is updated."
+  },
+  {
+    "q": "Why might some resolvers still give the old answer after an update?",
+    "options": [
+      "They may still have the old record stored in their cache",
+      "They never use cached records",
+      "The provider deletes the new record",
+      "All resolvers update at exactly the same moment"
+    ],
+    "answer": 0,
+    "explanation": "Some resolvers may still have the old record in their cache."
+  },
+  {
+    "q": "Why do DNS resolvers store records in their cache?",
+    "options": [
+      "To prevent all future updates",
+      "To reduce repeated queries",
+      "To change IP addresses themselves",
+      "To register new domains"
+    ],
+    "answer": 1,
+    "explanation": "Resolvers cache records to reduce repeated queries."
+  },
+  {
+    "q": "If a resolver already has the old record, what can it continue doing until the TTL expires?",
+    "options": [
+      "Returning only the new information",
+      "Deleting the new record",
+      "Returning that old information",
+      "Refusing every query"
+    ],
+    "answer": 2,
+    "explanation": "It can continue returning the old information until its TTL expires."
+  },
+  {
+    "q": "Which statement about users and resolvers is true?",
+    "options": [
+      "Every user uses their ISP's resolver",
+      "Every user uses Google Public DNS",
+      "Resolvers are shared by all users as one cache",
+      "Users do not all use the same DNS resolver"
+    ],
+    "answer": 3,
+    "explanation": "The article notes that users do not all use the same DNS resolver."
+  },
+  {
+    "q": "Which resolver might some users use, according to the article?",
+    "options": [
+      "Their ISP's DNS resolver",
+      "Only the authoritative provider's cache",
+      "A negative cache",
+      "No resolver at all"
+    ],
+    "answer": 0,
+    "explanation": "Some users use their ISP's DNS resolver."
+  },
+  {
+    "q": "What timeframe do some websites or hosting providers mention for DNS changes?",
+    "options": [
+      "Exactly 5 minutes",
+      "Up to 24-48 hours",
+      "Always one hour",
+      "No time at all"
+    ],
+    "answer": 1,
+    "explanation": "The article mentions claims that DNS changes can take up to 24-48 hours."
+  },
+  {
+    "q": "What does the 24-48 hour claim not mean?",
+    "options": [
+      "That caching can delay visibility",
+      "That different users may see different results",
+      "That every DNS update needs that much time",
+      "That TTL can affect propagation"
+    ],
+    "answer": 2,
+    "explanation": "Not every DNS update needs 24-48 hours."
+  },
+  {
+    "q": "Which statement about propagation time is true?",
+    "options": [
+      "Every change takes exactly 24 hours",
+      "Every change takes exactly 48 hours",
+      "Propagation time never depends on caching",
+      "There is no single fixed propagation time for all DNS changes"
+    ],
+    "answer": 3,
+    "explanation": "The article says there is no single fixed propagation time for all changes."
+  },
+  {
+    "q": "Which factor can affect how long propagation takes?",
+    "options": [
+      "The TTL of previously cached records",
+      "The colour of the website",
+      "The number of images on the homepage",
+      "The name of the old server only"
+    ],
+    "answer": 0,
+    "explanation": "The TTL of previously cached records is one factor affecting propagation time."
+  },
+  {
+    "q": "What can you do in advance if you plan to change a DNS record?",
+    "options": [
+      "Raise its TTL so old answers stay cached longer",
+      "Create a negative cache entry",
+      "Delete the record before planning",
+      "Lower its TTL"
+    ],
+    "answer": 3,
+    "explanation": "You can lower the TTL in advance of a planned record change."
+  },
+  {
+    "q": "In the article's TTL-preparation example, what is the old TTL?",
+    "options": [
+      "86400 seconds (24 hours)",
+      "300 seconds (5 minutes)",
+      "3600 seconds (one hour)",
+      "60 seconds (one minute)"
+    ],
+    "answer": 0,
+    "explanation": "The example starts from an old TTL of 86400 seconds, or 24 hours."
+  },
+  {
+    "q": "In that same example, what is the lowered TTL?",
+    "options": [
+      "86400 seconds (24 hours)",
+      "300 seconds (5 minutes)",
+      "3600 seconds (one hour)",
+      "30 seconds"
+    ],
+    "answer": 1,
+    "explanation": "The example lowers the TTL to 300 seconds, or 5 minutes."
+  },
+  {
+    "q": "What does changing the TTL not affect?",
+    "options": [
+      "How long future cached answers may stay",
+      "Planning for a migration",
+      "Records that are already cached with the previous TTL",
+      "The TTL value set on the record"
+    ],
+    "answer": 2,
+    "explanation": "Changing TTL does not affect records already cached with the previous TTL."
+  },
+  {
+    "q": "According to the summary, what does TTL control?",
+    "options": [
+      "How long a domain can be owned",
+      "How many resolvers exist",
+      "How fast a provider must answer",
+      "How long DNS records can stay cached"
+    ],
+    "answer": 3,
+    "explanation": "TTL controls how long DNS records can stay cached."
+  },
+  {
+    "q": "According to the summary, what does negative caching store?",
+    "options": [
+      "Responses when a requested domain or record does not exist",
+      "New IP addresses after a migration",
+      "Updated A records",
+      "Lists of public resolvers"
+    ],
+    "answer": 0,
+    "explanation": "Negative caching stores responses for requested domains or records that do not exist."
+  },
+  {
+    "q": "According to the summary, what is a DNS update?",
+    "options": [
+      "Only deleting a domain",
+      "Changing an existing DNS record or adding a new one",
+      "Only lowering a TTL",
+      "Only checking different resolvers"
+    ],
+    "answer": 1,
+    "explanation": "A DNS update is changing an existing record or adding a new one."
+  },
+  {
+    "q": "A provider shows the new IP, one visitor reaches the new server, and another still reaches the old server; what best explains this using the article?",
+    "options": [
+      "The provider stored two different new records for each visitor",
+      "Propagation always takes exactly 48 hours",
+      "Their resolvers may have different cached answers, with the old one not yet expired",
+      "The old server changed the DNS record back"
+    ],
+    "answer": 2,
+    "explanation": "Different resolver caches can leave one user with the new answer and another with an unexpired old answer."
+  }
+]

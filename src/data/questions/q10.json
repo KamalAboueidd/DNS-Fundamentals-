@@ -1,0 +1,222 @@
+[
+  {
+    "q": "Which situations does the article list as examples of DNS trouble at the start?",
+    "options": [
+      "A domain not resolving, pointing to an old IP, or a custom domain stopping after a DNS change",
+      "A forgotten email password only",
+      "A website with too many images",
+      "A browser with no bookmarks"
+    ],
+    "answer": 0,
+    "explanation": "The article opens with domains not resolving, old IPs, and custom domains stopping after DNS changes."
+  },
+  {
+    "q": "What is the 'Domain Not Found' problem in the article?",
+    "options": [
+      "The A record has an old IP",
+      "A domain or subdomain may not have the required DNS Record",
+      "Resolvers cache an old value",
+      "A resolver times out"
+    ],
+    "answer": 1,
+    "explanation": "Domain Not Found can occur when a domain or subdomain lacks the required DNS Record."
+  },
+  {
+    "q": "You configured example.com but forgot www.example.com; what can that cause?",
+    "options": [
+      "A DKIM signature failure",
+      "A higher MX priority",
+      "DNS resolution errors",
+      "Automatic DMARC rejection"
+    ],
+    "answer": 2,
+    "explanation": "Forgetting a record for www.example.com can cause DNS resolution errors."
+  },
+  {
+    "q": "What is the 'Wrong IP Address' problem?",
+    "options": [
+      "The domain name does not exist",
+      "The query is refused",
+      "No record type is available",
+      "The domain resolves but points to the wrong IP address"
+    ],
+    "answer": 3,
+    "explanation": "A domain may resolve successfully yet point to the wrong IP address."
+  },
+  {
+    "q": "What does REFUSED mean?",
+    "options": [
+      "The DNS server refused the query",
+      "The domain does not exist",
+      "The answer is cached",
+      "The record type is unavailable"
+    ],
+    "answer": 0,
+    "explanation": "REFUSED means the DNS server refused the query."
+  },
+  {
+    "q": "Which is a possible cause of NXDOMAIN listed in the article?",
+    "options": [
+      "DNSSEC validation failure",
+      "Incorrect domain spelling",
+      "Firewall blocking DNS traffic",
+      "An unavailable DNS server only"
+    ],
+    "answer": 1,
+    "explanation": "Incorrect domain spelling is a listed possible cause of NXDOMAIN."
+  },
+  {
+    "q": "Which NXDOMAIN cause involves a stored earlier answer?",
+    "options": [
+      "DNSSEC validation failure",
+      "Network connectivity problems",
+      "A cached negative response",
+      "An outdated A record IP"
+    ],
+    "answer": 2,
+    "explanation": "A cached negative response is listed as a possible NXDOMAIN cause."
+  },
+  {
+    "q": "Which is a possible cause of SERVFAIL?",
+    "options": [
+      "Incorrect domain spelling",
+      "A missing subdomain only",
+      "A cached negative response",
+      "DNSSEC validation failures"
+    ],
+    "answer": 3,
+    "explanation": "DNSSEC validation failures are a listed possible cause of SERVFAIL."
+  },
+  {
+    "q": "Which command checks an A record with nslookup?",
+    "options": [
+      "nslookup -type=A example.com",
+      "nslookup -type=MX example.com",
+      "dig example.com MX +short",
+      "ipconfig /flushdns"
+    ],
+    "answer": 0,
+    "explanation": "nslookup -type=A example.com checks the IPv4 record."
+  },
+  {
+    "q": "Which command checks mail servers with nslookup?",
+    "options": [
+      "nslookup -type=A example.com",
+      "nslookup -type=MX example.com",
+      "nslookup -type=NS example.com",
+      "dig +trace example.com"
+    ],
+    "answer": 1,
+    "explanation": "nslookup -type=MX example.com checks configured mail servers."
+  },
+  {
+    "q": "Which command displays NS Records with nslookup?",
+    "options": [
+      "nslookup -type=MX example.com",
+      "dig example.com A +short",
+      "nslookup -type=NS example.com",
+      "sudo resolvectl flush-caches"
+    ],
+    "answer": 2,
+    "explanation": "nslookup -type=NS example.com displays the domain's NS Records."
+  },
+  {
+    "q": "In 'nslookup example.com 1.1.1.1', what is 1.1.1.1?",
+    "options": [
+      "The domain's A record value",
+      "A TTL value",
+      "An authoritative Nameserver name",
+      "A specific DNS Resolver, Cloudflare's public resolver"
+    ],
+    "answer": 3,
+    "explanation": "That command sends the query to Cloudflare's public DNS Resolver at 1.1.1.1."
+  },
+  {
+    "q": "In 'dig @1.1.1.1 example.com A', where is the query sent?",
+    "options": [
+      "To Google's public DNS",
+      "To the authoritative Nameserver ns1.example.net",
+      "To Cloudflare's DNS Resolver",
+      "To the local cache only"
+    ],
+    "answer": 2,
+    "explanation": "dig @1.1.1.1 sends the query to Cloudflare's DNS Resolver."
+  },
+  {
+    "q": "Which command queries Google's public DNS in the article?",
+    "options": [
+      "dig @1.1.1.1 example.com A",
+      "nslookup example.com 1.1.1.1",
+      "dig +trace example.com",
+      "dig @8.8.8.8 example.com A"
+    ],
+    "answer": 3,
+    "explanation": "dig @8.8.8.8 example.com A queries Google's public DNS."
+  },
+  {
+    "q": "Why compare different resolvers?",
+    "options": [
+      "To identify whether the issue is resolver-specific or in the domain's DNS configuration",
+      "To change MX priority",
+      "To clear every resolver's cache",
+      "To create missing records"
+    ],
+    "answer": 0,
+    "explanation": "Comparing resolvers helps identify resolver-specific versus configuration issues."
+  },
+  {
+    "q": "What does 'dig +trace example.com' do?",
+    "options": [
+      "Clears the local cache",
+      "Follows the delegation path from Root DNS Servers toward authoritative Nameservers",
+      "Shows only an IP address",
+      "Checks only MX records"
+    ],
+    "answer": 1,
+    "explanation": "dig +trace follows delegation from Root servers toward authoritative Nameservers."
+  },
+  {
+    "q": "In Step 4, different results from 1.1.1.1 and 8.8.8.8 suggest what?",
+    "options": [
+      "The domain spelling is certainly wrong",
+      "The A record must be deleted",
+      "Caching or resolver-specific behavior may be involved",
+      "DMARC is rejecting mail"
+    ],
+    "answer": 2,
+    "explanation": "Different resolver results may involve caching or resolver-specific behavior."
+  },
+  {
+    "q": "What does querying the authoritative Nameserver directly in Step 5 help you check?",
+    "options": [
+      "Whether local cache clearing worked on ISPs",
+      "Whether MX servers accept mail",
+      "Whether DNSSEC reports exist",
+      "Whether it returns the expected record without a recursive Resolver's cached answer"
+    ],
+    "answer": 3,
+    "explanation": "Direct authoritative queries avoid relying on a recursive Resolver's cached answer."
+  },
+  {
+    "q": "In Step 6, what does clearing your local DNS cache NOT do?",
+    "options": [
+      "It does not clear public or ISP DNS Resolver caches",
+      "It does not affect your device",
+      "It does not require a command",
+      "It does not relate to TTL"
+    ],
+    "answer": 0,
+    "explanation": "Clearing local cache only affects your device, not public or ISP resolver caches."
+  },
+  {
+    "q": "Which command clears the Windows DNS Client Resolver Cache?",
+    "options": [
+      "sudo resolvectl flush-caches",
+      "ipconfig /flushdns",
+      "sudo dscacheutil -flushcache",
+      "dig +trace example.com"
+    ],
+    "answer": 1,
+    "explanation": "ipconfig /flushdns clears the Windows DNS Client Resolver Cache."
+  }
+]

@@ -1,0 +1,222 @@
+[
+  {
+    "q": "What are DNS Records?",
+    "options": [
+      "Instructions stored in a DNS Zone",
+      "IP addresses for laptops",
+      "Passwords for a domain",
+      "Mail messages"
+    ],
+    "answer": 0,
+    "explanation": "DNS Records are instructions stored in a DNS Zone."
+  },
+  {
+    "q": "What do DNS Records contain and tell DNS?",
+    "options": [
+      "Only website passwords",
+      "Information about a domain and how to handle different types of requests",
+      "Only the owner's home address",
+      "How to design a website"
+    ],
+    "answer": 1,
+    "explanation": "They contain domain information and tell DNS how to handle different request types."
+  },
+  {
+    "q": "Which set lists purposes mentioned for different records?",
+    "options": [
+      "Designing pages, storing images, and running code",
+      "Assigning private IPs and translating addresses with NAT",
+      "Connecting to IP addresses, pointing to mail servers, verifying ownership, and identifying authoritative servers",
+      "Choosing Wi-Fi passwords and router settings"
+    ],
+    "answer": 2,
+    "explanation": "The article lists those different record purposes."
+  },
+  {
+    "q": "Can one domain have different records for its website and email service?",
+    "options": [
+      "No, one record must do both",
+      "Only if it has no website",
+      "Only with a PTR record",
+      "Yes, a domain can have different records for website and email"
+    ],
+    "answer": 3,
+    "explanation": "A domain can have different DNS Records for its website and email service."
+  },
+  {
+    "q": "In the A Record example, what value is shown for @?",
+    "options": [
+      "192.0.2.10",
+      "2001:db8::10",
+      "mail.example.com",
+      "verification-token=abc123"
+    ],
+    "answer": 0,
+    "explanation": "The A example shows @ with value 192.0.2.10."
+  },
+  {
+    "q": "What are A Records commonly used to connect to servers?",
+    "options": [
+      "Only email authentication",
+      "Websites and other services",
+      "Only reverse lookups",
+      "Only domain ownership proofs"
+    ],
+    "answer": 1,
+    "explanation": "A Records commonly connect websites and other services to servers."
+  },
+  {
+    "q": "What does an AAAA Record connect a domain name or hostname to?",
+    "options": [
+      "An IPv4 address",
+      "Another hostname",
+      "An IPv6 address",
+      "A text value"
+    ],
+    "answer": 2,
+    "explanation": "An AAAA Record connects a name to an IPv6 address."
+  },
+  {
+    "q": "In the AAAA example, what value is shown for @?",
+    "options": [
+      "192.0.2.10",
+      "example.com",
+      "ns1.dns-provider.example",
+      "2001:db8::10"
+    ],
+    "answer": 3,
+    "explanation": "The AAAA example shows @ with value 2001:db8::10."
+  },
+  {
+    "q": "What special feature do some providers offer regarding CNAMEs?",
+    "options": [
+      "Aliases at the root domain",
+      "Free email servers",
+      "Reverse lookup for every IP",
+      "Automatic TXT verification"
+    ],
+    "answer": 0,
+    "explanation": "Some providers offer special features to support aliases at the root domain."
+  },
+  {
+    "q": "What does MX stand for?",
+    "options": [
+      "Message Extension",
+      "Mail Exchange",
+      "Mail Extension Record",
+      "Main Exchange"
+    ],
+    "answer": 1,
+    "explanation": "MX stands for Mail Exchange."
+  },
+  {
+    "q": "What does an MX Record specify?",
+    "options": [
+      "Which IPv6 address a site uses",
+      "Which text proves ownership",
+      "Which mail servers receive emails for a domain",
+      "Which servers are authoritative"
+    ],
+    "answer": 2,
+    "explanation": "An MX Record specifies which mail servers receive emails for a domain."
+  },
+  {
+    "q": "In the MX example, what are the priority and value for @?",
+    "options": [
+      "Priority 20 and www.example.com",
+      "Priority 10 and 192.0.2.10",
+      "No priority and verification-token=abc123",
+      "Priority 10 and mail.example.com"
+    ],
+    "answer": 3,
+    "explanation": "The MX example uses priority 10 and mail.example.com."
+  },
+  {
+    "q": "In the TXT example, what value is shown for @?",
+    "options": [
+      "mail.example.com",
+      "192.0.2.10",
+      "verification-token=abc123",
+      "ns2.dns-provider.example"
+    ],
+    "answer": 2,
+    "explanation": "The TXT example value is verification-token=abc123."
+  },
+  {
+    "q": "Why might a service ask you to add a TXT Record?",
+    "options": [
+      "To point www to another hostname",
+      "To choose a mail server",
+      "To map an IP back to a hostname",
+      "To prove that you own a domain"
+    ],
+    "answer": 3,
+    "explanation": "Services may ask for a TXT Record to prove domain ownership."
+  },
+  {
+    "q": "What does NS stand for?",
+    "options": [
+      "Name Server",
+      "Network Service",
+      "Name Storage",
+      "New Server"
+    ],
+    "answer": 0,
+    "explanation": "NS stands for Name Server."
+  },
+  {
+    "q": "What does an NS Record identify?",
+    "options": [
+      "The mail servers for a domain",
+      "The authoritative DNS servers responsible for a domain or delegated subdomain",
+      "The IPv4 address of a hostname",
+      "Text used for verification"
+    ],
+    "answer": 1,
+    "explanation": "An NS Record identifies authoritative DNS servers for a domain or delegated subdomain."
+  },
+  {
+    "q": "Where are PTR Records commonly used?",
+    "options": [
+      "Domain ownership verification only",
+      "Connecting www to a root domain",
+      "Network troubleshooting, logging, and email server configuration",
+      "Choosing DNS providers only"
+    ],
+    "answer": 2,
+    "explanation": "PTR Records are commonly used in troubleshooting, logging, and email server configuration."
+  },
+  {
+    "q": "Who usually manages PTR Records?",
+    "options": [
+      "The website visitor",
+      "The domain's TXT service",
+      "The mail sender only",
+      "The organization that controls the IP address range, such as an ISP or hosting provider"
+    ],
+    "answer": 3,
+    "explanation": "They are usually managed by the organization controlling the IP range, such as an ISP or hosting provider."
+  },
+  {
+    "q": "Which summary pairing is correct?",
+    "options": [
+      "NS identifies authoritative DNS servers",
+      "A maps a hostname to IPv6",
+      "AAAA maps a hostname to IPv4",
+      "MX maps an IP back to a hostname"
+    ],
+    "answer": 0,
+    "explanation": "The summary pairs NS with identifying authoritative DNS servers."
+  },
+  {
+    "q": "Why does understanding DNS Records help developers?",
+    "options": [
+      "To assign private IPs inside a home",
+      "To configure custom domains, connect applications to hosting providers, and troubleshoot DNS problems",
+      "To replace IP addresses with text",
+      "To avoid using DNS providers"
+    ],
+    "answer": 1,
+    "explanation": "It helps configure domains, connect applications to hosting, and troubleshoot DNS."
+  }
+]

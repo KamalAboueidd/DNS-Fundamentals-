@@ -1,0 +1,222 @@
+[
+  {
+    "q": "What does DNS stand for?",
+    "options": [
+      "Domain Name System",
+      "Domain Network Service",
+      "Digital Name Server",
+      "Domain Navigation System"
+    ],
+    "answer": 0,
+    "explanation": "DNS stands for Domain Name System."
+  },
+  {
+    "q": "What is a domain name?",
+    "options": [
+      "A numerical network address",
+      "The name people use to visit a website",
+      "A full URL including its path",
+      "A single DNS server"
+    ],
+    "answer": 1,
+    "explanation": "A domain name is the name people use to visit a website."
+  },
+  {
+    "q": "Which of these is given as an example of a domain name?",
+    "options": [
+      "192.168.1.1",
+      "2001:db8::1",
+      "github.com",
+      "https://google.com/search"
+    ],
+    "answer": 2,
+    "explanation": "The article lists github.com as a domain name example."
+  },
+  {
+    "q": "In https://google.com/search, what is the domain name?",
+    "options": [
+      "https://google.com/search",
+      "search",
+      "https",
+      "google.com"
+    ],
+    "answer": 3,
+    "explanation": "The article says google.com is the domain name in that URL."
+  },
+  {
+    "q": "For websites, what does DNS help find?",
+    "options": [
+      "The IP address connected to a domain name",
+      "The website's written content",
+      "A new domain name",
+      "The user's browser"
+    ],
+    "answer": 0,
+    "explanation": "For websites, DNS helps find the IP address connected to a domain name."
+  },
+  {
+    "q": "Which statement about DNS is true?",
+    "options": [
+      "It is one single server",
+      "It is a distributed system across many DNS servers around the world",
+      "It works only inside one browser",
+      "It stores website content"
+    ],
+    "answer": 1,
+    "explanation": "DNS is a distributed system working across many DNS servers around the world."
+  },
+  {
+    "q": "In the article's main idea, what do people remember?",
+    "options": [
+      "IP addresses for every website",
+      "IPv6 addresses",
+      "Domain names",
+      "Server locations"
+    ],
+    "answer": 2,
+    "explanation": "The main idea is that people remember domain names."
+  },
+  {
+    "q": "In the article's main idea, what do computers use for network communication?",
+    "options": [
+      "Domain names only",
+      "Full URLs only",
+      "Website content",
+      "IP addresses"
+    ],
+    "answer": 3,
+    "explanation": "Computers use IP addresses for network communication."
+  },
+  {
+    "q": "Why does the article mention remembering a number such as 142.250.x.x?",
+    "options": [
+      "To show remembering an IP address for every website would be difficult",
+      "To give a domain name example",
+      "To show an IPv6 address",
+      "To name a DNS server"
+    ],
+    "answer": 0,
+    "explanation": "It illustrates how difficult remembering IP addresses instead of google.com would be."
+  },
+  {
+    "q": "Which statement is true according to the article?",
+    "options": [
+      "DNS is a single server",
+      "DNS helps computers find services on the internet by using domain names",
+      "Domain names are numerical addresses",
+      "People find IP addresses easier to remember than names"
+    ],
+    "answer": 1,
+    "explanation": "DNS helps computers find internet services by using domain names."
+  },
+  {
+    "q": "Which of these is NOT a domain name as presented in the article?",
+    "options": [
+      "google.com",
+      "github.com",
+      "https://google.com/search",
+      "youtube.com"
+    ],
+    "answer": 2,
+    "explanation": "That full address is a URL, while google.com is its domain name."
+  },
+  {
+    "q": "Which of these is an IP address rather than a domain name?",
+    "options": [
+      "example.com",
+      "github.com",
+      "youtube.com",
+      "203.0.113.10"
+    ],
+    "answer": 3,
+    "explanation": "203.0.113.10 is presented as an example IPv4 address."
+  },
+  {
+    "q": "Which three things does the article say we first need to know?",
+    "options": [
+      "Browsers, servers, and content",
+      "URLs, paths, and searches",
+      "Domain Names, IP Addresses, and DNS",
+      "IPv4, IPv6, and documentation"
+    ],
+    "answer": 2,
+    "explanation": "The article introduces Domain Names, IP Addresses, and DNS first."
+  },
+  {
+    "q": "For example.com, what is shown as the DNS result?",
+    "options": [
+      "A new domain name",
+      "The website content",
+      "A full URL",
+      "An IP address connected to this domain"
+    ],
+    "answer": 3,
+    "explanation": "The DNS result for example.com is an IP address connected to the domain."
+  },
+  {
+    "q": "If there were no domain names, what problem does the article highlight?",
+    "options": [
+      "Remembering a long number every time you visit a website would be difficult",
+      "Browsers could not show content",
+      "Computers could not use IP addresses",
+      "Websites would have no servers"
+    ],
+    "answer": 0,
+    "explanation": "The article says remembering a long number for every website would be difficult."
+  },
+  {
+    "q": "A browser has received the IP address for a site. What does it do next in the example?",
+    "options": [
+      "Asks the user to memorise it",
+      "Uses it to connect to the website's server",
+      "Changes it into a domain name",
+      "Sends content to the website"
+    ],
+    "answer": 1,
+    "explanation": "The browser uses the IP address to connect to the website's server."
+  },
+  {
+    "q": "Which statement is false according to the article?",
+    "options": [
+      "DNS is distributed across many servers",
+      "People remember domain names",
+      "DNS is one single server",
+      "Computers use IP addresses"
+    ],
+    "answer": 2,
+    "explanation": "The article explicitly says DNS is not one single server."
+  },
+  {
+    "q": "Why do we need DNS, in one idea from the article?",
+    "options": [
+      "People prefer long numbers while computers prefer names",
+      "Websites have no IP addresses",
+      "Browsers cannot connect to servers",
+      "People find names easier to remember while computers use IP addresses"
+    ],
+    "answer": 3,
+    "explanation": "DNS is needed because people remember names and computers use IP addresses."
+  },
+  {
+    "q": "In simple words, what does DNS connect domain names to?",
+    "options": [
+      "The information computers need to find internet services",
+      "Website content stored in the browser",
+      "A single server",
+      "Long numbers people must memorise"
+    ],
+    "answer": 0,
+    "explanation": "DNS connects domain names to the information computers need to find internet services."
+  },
+  {
+    "q": "You type google.com and the site opens in seconds. According to the article, what helps your computer find the correct website?",
+    "options": [
+      "Memorising 142.250.x.x yourself",
+      "DNS helping find the IP address connected to the domain",
+      "The URL path alone",
+      "A single DNS server storing the site"
+    ],
+    "answer": 1,
+    "explanation": "DNS helps find the IP address connected to google.com so the browser can connect."
+  }
+]

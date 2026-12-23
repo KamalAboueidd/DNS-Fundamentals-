@@ -1,0 +1,222 @@
+[
+  {
+    "q": "What does IP stand for in IP Address?",
+    "options": [
+      "Internet Protocol",
+      "Internet Provider",
+      "Internal Program",
+      "Interface Port"
+    ],
+    "answer": 0,
+    "explanation": "The article expands IP Address as Internet Protocol Address."
+  },
+  {
+    "q": "What is an IP address, according to the article?",
+    "options": [
+      "A password for Wi-Fi",
+      "A numerical address assigned to a network interface",
+      "A website name",
+      "A mail server name"
+    ],
+    "answer": 1,
+    "explanation": "It is a numerical address assigned to a network interface."
+  },
+  {
+    "q": "What does an IP address help devices do?",
+    "options": [
+      "Store files on a device",
+      "Verify domain ownership",
+      "Identify devices and communicate over a network",
+      "Choose a mail server"
+    ],
+    "answer": 2,
+    "explanation": "IP addresses help identify devices and allow them to communicate over a network."
+  },
+  {
+    "q": "The article compares an IP address to what?",
+    "options": [
+      "A phone book",
+      "A house key",
+      "A postal stamp",
+      "A home address"
+    ],
+    "answer": 3,
+    "explanation": "It compares an IP address to a home address used to know where to send something."
+  },
+  {
+    "q": "What value range can each IPv4 octet have?",
+    "options": [
+      "0 to 255",
+      "0 to 9",
+      "1 to 100",
+      "0 to 1000"
+    ],
+    "answer": 0,
+    "explanation": "Each octet has a value between 0 and 255."
+  },
+  {
+    "q": "About how many unique addresses does IPv4 support?",
+    "options": [
+      "Approximately 4.3 million",
+      "Approximately 4.3 billion",
+      "Approximately 430 billion",
+      "An unlimited number"
+    ],
+    "answer": 1,
+    "explanation": "IPv4 supports approximately 4.3 billion unique addresses."
+  },
+  {
+    "q": "What limitation of IPv4 does the article mention?",
+    "options": [
+      "It cannot be used on home networks",
+      "It has no octets",
+      "The number of available IPv4 addresses is limited",
+      "It only works for email"
+    ],
+    "answer": 2,
+    "explanation": "The article says the number of available IPv4 addresses is limited."
+  },
+  {
+    "q": "Why was IPv6 introduced?",
+    "options": [
+      "To replace home addresses",
+      "To store text records",
+      "To remove routers",
+      "To provide a much larger number of IP addresses"
+    ],
+    "answer": 3,
+    "explanation": "IPv6 was introduced to provide a much larger number of IP addresses."
+  },
+  {
+    "q": "What separator does IPv6 use?",
+    "options": [
+      "Colons (:)",
+      "Dots (.)",
+      "Commas (,)",
+      "Underscores (_)"
+    ],
+    "answer": 0,
+    "explanation": "IPv6 uses colons as its separator."
+  },
+  {
+    "q": "A device address written with dots between four decimal parts matches which version in the article?",
+    "options": [
+      "IPv6",
+      "IPv4",
+      "NAT",
+      "Public IP only"
+    ],
+    "answer": 1,
+    "explanation": "IPv4 is decimal, uses dots, and has four octets."
+  },
+  {
+    "q": "An address written with colons and hexadecimal numbers matches which version?",
+    "options": [
+      "IPv4",
+      "Private IPv4 range",
+      "IPv6",
+      "NAT"
+    ],
+    "answer": 2,
+    "explanation": "IPv6 uses hexadecimal numbers and colons."
+  },
+  {
+    "q": "Why do we need IPv6, according to the article?",
+    "options": [
+      "IPv4 uses colons",
+      "Routers no longer exist",
+      "Websites stopped using IP addresses",
+      "Devices connected to the internet have increased and IPv4 addresses are limited"
+    ],
+    "answer": 3,
+    "explanation": "More connected devices and limited IPv4 addresses created the need for IPv6."
+  },
+  {
+    "q": "How can devices inside the same local network communicate?",
+    "options": [
+      "Using only public IP addresses",
+      "Using TXT records",
+      "Using their private IP addresses",
+      "Using home addresses"
+    ],
+    "answer": 2,
+    "explanation": "Devices inside the same local network can communicate using their private IP addresses."
+  },
+  {
+    "q": "Are Private IP addresses directly reachable from the public internet?",
+    "options": [
+      "Yes, always directly reachable",
+      "Yes, if written with colons",
+      "Yes, when they have four octets",
+      "No, they are not directly reachable"
+    ],
+    "answer": 3,
+    "explanation": "Private IP addresses are not directly reachable from the public internet."
+  },
+  {
+    "q": "Which range is listed as a common IPv4 private range?",
+    "options": [
+      "10.0.0.0/8",
+      "192.0.2.0/24",
+      "2001:db8::/32",
+      "8.8.8.0/24"
+    ],
+    "answer": 0,
+    "explanation": "The article lists 10.0.0.0/8 as a common private range."
+  },
+  {
+    "q": "What example is given for the 10.0.0.0/8 private range?",
+    "options": [
+      "172.16.1.10",
+      "10.0.0.5",
+      "192.168.1.10",
+      "2001:db8::10"
+    ],
+    "answer": 1,
+    "explanation": "The example for 10.0.0.0/8 is 10.0.0.5."
+  },
+  {
+    "q": "In the summary table, how is IPv4 defined?",
+    "options": [
+      "A 128-bit IP addressing system",
+      "An IP used inside private networks",
+      "A 32-bit IP addressing system",
+      "A technique that translates network addresses"
+    ],
+    "answer": 2,
+    "explanation": "The summary defines IPv4 as a 32-bit IP addressing system."
+  },
+  {
+    "q": "In the summary table, how is IPv6 defined?",
+    "options": [
+      "A 32-bit IP addressing system",
+      "An IP used on the public internet",
+      "A numerical address only",
+      "A 128-bit IP addressing system"
+    ],
+    "answer": 3,
+    "explanation": "The summary defines IPv6 as a 128-bit IP addressing system."
+  },
+  {
+    "q": "In the summary table, how is NAT defined?",
+    "options": [
+      "A technique that translates network addresses",
+      "An IP used inside private networks",
+      "A 128-bit addressing system",
+      "A globally unique address"
+    ],
+    "answer": 0,
+    "explanation": "The summary defines NAT as a technique that translates network addresses."
+  },
+  {
+    "q": "Why is understanding IP addresses important for developers, according to the article?",
+    "options": [
+      "They replace all DNS records",
+      "They are part of how devices, servers, and applications communicate over networks",
+      "They are only used for email security",
+      "They remove the need for routers"
+    ],
+    "answer": 1,
+    "explanation": "IP addresses are part of how devices, servers, and applications communicate over networks."
+  }
+]

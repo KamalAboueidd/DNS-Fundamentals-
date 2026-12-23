@@ -1,0 +1,222 @@
+[
+  {
+    "q": "What is a Domain Registrar according to the article?",
+    "options": [
+      "A company that allows you to register and manage domain names",
+      "A service that only runs and serves applications",
+      "A service that only answers DNS queries",
+      "A record type used for email"
+    ],
+    "answer": 0,
+    "explanation": "The article defines a Domain Registrar as a company that allows you to register and manage domain names."
+  },
+  {
+    "q": "You want to check whether example.com is available and register it. Which service do you use first?",
+    "options": [
+      "A Hosting Provider only",
+      "A Domain Registrar",
+      "An MX record",
+      "A DNS Resolver"
+    ],
+    "answer": 1,
+    "explanation": "The article says you can use a registrar to check if a domain is available and register it."
+  },
+  {
+    "q": "Which task is listed as something a registrar usually allows you to do?",
+    "options": [
+      "Deploy a Next.js application",
+      "Answer every DNS query for a zone",
+      "Renew your domain registration",
+      "Provide computing resources for an app"
+    ],
+    "answer": 2,
+    "explanation": "Renewing domain registration is listed among the registrar's usual functions."
+  },
+  {
+    "q": "Where would you manage domain contact information, according to the article?",
+    "options": [
+      "Through an A record",
+      "Only through the Hosting Provider",
+      "In the browser",
+      "Through the Domain Registrar"
+    ],
+    "answer": 3,
+    "explanation": "Managing domain contact information is listed as a registrar function."
+  },
+  {
+    "q": "Which set contains only examples of DNS Providers given in the article?",
+    "options": [
+      "Cloudflare, Amazon Route 53, and Google Cloud DNS",
+      "Hostinger, Namecheap, and GoDaddy",
+      "Vercel, Netlify, and AWS",
+      "React, Next.js, and example.com"
+    ],
+    "answer": 0,
+    "explanation": "Cloudflare, Amazon Route 53, and Google Cloud DNS are the article's DNS Provider examples."
+  },
+  {
+    "q": "Which statement about registrars and DNS Providers is true in the article?",
+    "options": [
+      "Your DNS Provider must always be your registrar",
+      "Your DNS Provider does not have to be the same company where you registered your domain",
+      "A registrar can never provide DNS services",
+      "A DNS Provider must also host your website"
+    ],
+    "answer": 1,
+    "explanation": "The article stresses that the DNS Provider does not have to be the same company as the registrar."
+  },
+  {
+    "q": "What is a Hosting Provider according to the article?",
+    "options": [
+      "A company that registers domain names",
+      "A service that manages DNS Records only",
+      "A service that provides the infrastructure needed to run and serve your website or application",
+      "A command that shows Nameservers"
+    ],
+    "answer": 2,
+    "explanation": "A Hosting Provider provides the infrastructure needed to run and serve a website or application."
+  },
+  {
+    "q": "Which resources may a Hosting Provider provide, according to the article?",
+    "options": [
+      "Domain renewals and transfers only",
+      "Nameservers and MX records only",
+      "Contact information and registration periods",
+      "Servers, storage, computing resources, and deployment services"
+    ],
+    "answer": 3,
+    "explanation": "The article says hosting may provide servers, storage, computing resources, and deployment services."
+  },
+  {
+    "q": "After registering with Hostinger in the scenario, who provides the Nameservers for managing DNS in Cloudflare?",
+    "options": [
+      "Cloudflare",
+      "Vercel",
+      "The browser",
+      "An MX record"
+    ],
+    "answer": 0,
+    "explanation": "In Step 2, Cloudflare provides its Nameservers for the domain."
+  },
+  {
+    "q": "In the scenario, where do you replace the current Nameservers with Cloudflare's?",
+    "options": [
+      "In the Vercel project code",
+      "In your domain settings at Hostinger",
+      "In an A record at Cloudflare",
+      "In the browser address bar"
+    ],
+    "answer": 1,
+    "explanation": "You replace the Nameservers in the domain settings at Hostinger, the registrar."
+  },
+  {
+    "q": "After the Nameservers are replaced in the scenario, what does Cloudflare become?",
+    "options": [
+      "The Domain Registrar for the domain",
+      "The Hosting Provider for the website",
+      "The authoritative DNS Provider for the domain",
+      "The owner of the registration period"
+    ],
+    "answer": 2,
+    "explanation": "Once Cloudflare's Nameservers are set, Cloudflare becomes the authoritative DNS Provider."
+  },
+  {
+    "q": "After the Nameserver configuration is active in the scenario, where do you manage A, CNAME, MX, and TXT records?",
+    "options": [
+      "Through Hostinger because it is the registrar",
+      "Through Vercel's deployment code",
+      "Through the browser",
+      "Through the Cloudflare dashboard"
+    ],
+    "answer": 3,
+    "explanation": "After activation, DNS Records are managed through the Cloudflare dashboard."
+  },
+  {
+    "q": "What decides where you should add your DNS Records?",
+    "options": [
+      "Where the website code was written",
+      "Which company sold the hosting plan only",
+      "Your domain's authoritative Nameservers",
+      "The domain's contact information"
+    ],
+    "answer": 2,
+    "explanation": "The article says the answer depends on the domain's authoritative Nameservers."
+  },
+  {
+    "q": "Your Nameservers point to Cloudflare. Where should you manage your DNS Records?",
+    "options": [
+      "In the registrar, wherever that is",
+      "In the Hosting Provider in every case",
+      "In the browser",
+      "In Cloudflare"
+    ],
+    "answer": 3,
+    "explanation": "If Nameservers point to Cloudflare, DNS Records are managed in Cloudflare."
+  },
+  {
+    "q": "Your Nameservers point to Hostinger. Where should you manage your DNS Records?",
+    "options": [
+      "In Hostinger",
+      "In Cloudflare automatically",
+      "In Vercel automatically",
+      "In a TXT record"
+    ],
+    "answer": 0,
+    "explanation": "If Nameservers point to Hostinger, DNS Records are managed in Hostinger."
+  },
+  {
+    "q": "Your Nameservers point to a DNS Provider other than your registrar and host. Where do you manage records?",
+    "options": [
+      "At the registrar anyway",
+      "At that DNS Provider",
+      "At the Hosting Provider anyway",
+      "Records cannot be managed in that setup"
+    ],
+    "answer": 1,
+    "explanation": "If Nameservers point to another DNS Provider, records are managed there."
+  },
+  {
+    "q": "Which of these is NOT listed in the article as a registrar function?",
+    "options": [
+      "Registering a new domain",
+      "Managing domain contact information",
+      "Deploying a React application",
+      "Transferring the domain to another registrar"
+    ],
+    "answer": 2,
+    "explanation": "Deploying applications is the Hosting Provider's role, not a listed registrar function."
+  },
+  {
+    "q": "Which record types are named together in Step 3 of the scenario?",
+    "options": [
+      "NS, SOA, PTR, and SRV",
+      "Registrar, Hosting, and Renewal",
+      "React, Next.js, and Vercel",
+      "A, AAAA, CNAME, MX, and TXT"
+    ],
+    "answer": 3,
+    "explanation": "Step 3 names A, AAAA, CNAME, MX, and TXT as records managed in Cloudflare."
+  },
+  {
+    "q": "What is the correct order of the article's five-step scenario?",
+    "options": [
+      "Register the domain, choose the DNS Provider and set its Nameservers, manage DNS Records, deploy the website, then the domain is connected",
+      "Deploy the website, register the domain, visit the site, renew it, then choose DNS",
+      "Manage DNS Records, register the domain, deploy, then replace Nameservers",
+      "Visit the domain, transfer it, host it, then register it"
+    ],
+    "answer": 0,
+    "explanation": "The scenario runs from registration through DNS Provider choice, records, and deployment to a connected domain."
+  },
+  {
+    "q": "Why does understanding these differences help developers, according to the summary?",
+    "options": [
+      "It removes the need to renew domains",
+      "It helps them connect custom domains, configure DNS Records, and deploy websites correctly",
+      "It makes DNS Records unnecessary",
+      "It means one company must provide every service"
+    ],
+    "answer": 1,
+    "explanation": "The summary says this understanding helps connect custom domains, configure DNS Records, and deploy websites correctly."
+  }
+]

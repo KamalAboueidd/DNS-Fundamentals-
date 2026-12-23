@@ -1,0 +1,222 @@
+[
+  {
+    "q": "Besides helping users access websites, what other role does the article say DNS plays?",
+    "options": [
+      "An important role in email communication",
+      "Only storing website files",
+      "Only assigning IP addresses to laptops",
+      "Only encrypting web pages"
+    ],
+    "answer": 0,
+    "explanation": "The article opens by noting DNS also plays an important role in email communication."
+  },
+  {
+    "q": "In the article's custom-domain example, which address is used?",
+    "options": [
+      "admin@provider.example",
+      "hello@example.com",
+      "mail@mail.example.com",
+      "dmarc@example.com"
+    ],
+    "answer": 1,
+    "explanation": "The article uses hello@example.com as its custom-domain email example."
+  },
+  {
+    "q": "What are Email DNS Records?",
+    "options": [
+      "Messages stored in a mailbox",
+      "Passwords for email accounts",
+      "DNS entries used to configure email services for a domain",
+      "Web pages that list email addresses"
+    ],
+    "answer": 2,
+    "explanation": "Email DNS Records are defined as DNS entries used to configure email services for a domain."
+  },
+  {
+    "q": "Which pair of jobs do Email DNS Records help with?",
+    "options": [
+      "Writing email content and designing templates",
+      "Storing attachments and compressing inboxes",
+      "Registering domains and hosting websites",
+      "Finding where to deliver email and verifying authenticity of incoming messages"
+    ],
+    "answer": 3,
+    "explanation": "They help mail servers find delivery destinations and help receiving servers verify authenticity."
+  },
+  {
+    "q": "What does MX priority determine?",
+    "options": [
+      "Which mail server should be preferred",
+      "Which senders are authorized",
+      "How long email is cached",
+      "Which signature key is used"
+    ],
+    "answer": 0,
+    "explanation": "MX priority determines which mail server should be preferred."
+  },
+  {
+    "q": "For MX priority, which statement is true?",
+    "options": [
+      "A higher number means a higher priority",
+      "A lower number means a higher priority",
+      "Priority numbers do not affect preference",
+      "Priority 0 means the server is disabled in the article"
+    ],
+    "answer": 1,
+    "explanation": "A lower MX priority number means a higher priority."
+  },
+  {
+    "q": "mail1.example.com has priority 10 and mail2.example.com has priority 20; which is preferred?",
+    "options": [
+      "mail2.example.com",
+      "Both equally in the article's example",
+      "mail1.example.com",
+      "Neither until DMARC passes"
+    ],
+    "answer": 2,
+    "explanation": "With priorities 10 and 20, mail1.example.com is the preferred server."
+  },
+  {
+    "q": "When can the second MX server in the article's example be used?",
+    "options": [
+      "Only to send outgoing mail",
+      "Only to publish the DKIM public key",
+      "Only when SPF fails",
+      "As an alternative when the preferred server is unavailable"
+    ],
+    "answer": 3,
+    "explanation": "The second server can be used as an alternative when the preferred server is unavailable."
+  },
+  {
+    "q": "What does the SPF ip4 mechanism do?",
+    "options": [
+      "Authorizes an IPv4 address or range",
+      "Authorizes an IPv6 address or range",
+      "Uses another domain's SPF rules",
+      "Matches all other senders"
+    ],
+    "answer": 0,
+    "explanation": "The ip4 mechanism authorizes an IPv4 address or range."
+  },
+  {
+    "q": "What does the SPF ip6 mechanism do?",
+    "options": [
+      "Authorizes an IPv4 address or range",
+      "Authorizes an IPv6 address or range",
+      "Authorizes MX servers",
+      "Publishes a public key"
+    ],
+    "answer": 1,
+    "explanation": "The ip6 mechanism authorizes an IPv6 address or range."
+  },
+  {
+    "q": "What does the SPF include mechanism do?",
+    "options": [
+      "Matches all other senders",
+      "Signs outgoing email",
+      "Uses another domain's SPF rules",
+      "Sets DMARC policy to none"
+    ],
+    "answer": 2,
+    "explanation": "The include mechanism uses another domain's SPF rules."
+  },
+  {
+    "q": "What does the SPF mx mechanism do?",
+    "options": [
+      "Sets MX priority",
+      "Rejects failing email",
+      "Verifies a DKIM signature",
+      "Authorizes servers listed in the domain's MX Records"
+    ],
+    "answer": 3,
+    "explanation": "The mx mechanism authorizes servers listed in the domain's MX Records."
+  },
+  {
+    "q": "Where is the DKIM public key published and what is it used for?",
+    "options": [
+      "In an MX Record, used to choose delivery servers",
+      "In the From address, used to align DMARC",
+      "In a DNS TXT Record, used by receiving servers to verify the signature",
+      "Kept secret, used to sign mail"
+    ],
+    "answer": 2,
+    "explanation": "The public key is published in a DNS TXT Record for receiving servers to verify the signature."
+  },
+  {
+    "q": "In DKIM's flow, what is added to the email headers after signing?",
+    "options": [
+      "An SPF record",
+      "A DMARC policy",
+      "An MX priority",
+      "A DKIM-Signature"
+    ],
+    "answer": 3,
+    "explanation": "After signing, a DKIM-Signature is added to the email headers."
+  },
+  {
+    "q": "What is the correct DKIM order in the article?",
+    "options": [
+      "Sign with private key, add DKIM-Signature, receiver reads it, verify with DNS public key",
+      "Publish private key, sign with public key, receiver deletes signature",
+      "Check MX, set DMARC reject, then sign",
+      "Receiver signs, sender verifies with private key"
+    ],
+    "answer": 0,
+    "explanation": "DKIM flows from private-key signing to header signature to verification with the DNS public key."
+  },
+  {
+    "q": "Which name shows a DKIM selector example from the article?",
+    "options": [
+      "_dmarc.example.com",
+      "selector1._domainkey.example.com",
+      "mail1.example.com",
+      "_spf.provider.example"
+    ],
+    "answer": 1,
+    "explanation": "The selector example is selector1._domainkey.example.com."
+  },
+  {
+    "q": "What does DMARC policy reject ask receiving servers to do?",
+    "options": [
+      "Monitor only",
+      "Treat failing emails as suspicious",
+      "Reject failing emails",
+      "Sign failing emails"
+    ],
+    "answer": 2,
+    "explanation": "Reject asks receiving servers to reject failing emails."
+  },
+  {
+    "q": "DMARC alignment compares the SPF or DKIM domain with what?",
+    "options": [
+      "The MX priority value",
+      "The recipient's domain only",
+      "The selector name only",
+      "The domain in the visible From address"
+    ],
+    "answer": 3,
+    "explanation": "Alignment checks whether the SPF or DKIM domain aligns with the visible From domain."
+  },
+  {
+    "q": "For DMARC to pass, what must happen according to the article?",
+    "options": [
+      "At least one of SPF or DKIM must pass with required domain alignment",
+      "Both SPF and DKIM must always pass",
+      "MX must have priority 10",
+      "The DMARC policy must be none"
+    ],
+    "answer": 0,
+    "explanation": "DMARC passes when at least one of SPF or DKIM passes with required alignment."
+  },
+  {
+    "q": "In the article's sending flow, after SPF and DKIM checks, what does the receiving server check before deciding handling?",
+    "options": [
+      "Only the MX priority",
+      "The DMARC policy and alignment",
+      "The sender's mailbox password",
+      "The website's homepage"
+    ],
+    "answer": 1,
+    "explanation": "When sending, the receiver checks DMARC policy and alignment before deciding how to handle the message."
+  }
+]

@@ -1,0 +1,222 @@
+[
+  {
+    "q": "What are Nameservers according to the article?",
+    "options": [
+      "DNS servers that store and provide DNS information for the domains they manage",
+      "Companies that register domain names",
+      "Services that deploy web applications",
+      "Records that contain only IP addresses"
+    ],
+    "answer": 0,
+    "explanation": "Nameservers are DNS servers that store and provide DNS information for the domains they manage."
+  },
+  {
+    "q": "Which records do Nameservers hold, according to the article?",
+    "options": [
+      "Only domain registration receipts",
+      "Records such as A, AAAA, CNAME, MX, and TXT",
+      "Only website files",
+      "Only registrar contact forms"
+    ],
+    "answer": 1,
+    "explanation": "Nameservers hold DNS Records such as A, AAAA, CNAME, MX, and TXT."
+  },
+  {
+    "q": "When a DNS Resolver needs information about a domain, where does it eventually arrive?",
+    "options": [
+      "The domain registrar's billing page",
+      "The Hosting Provider's deployment log",
+      "The authoritative Nameservers responsible for that domain",
+      "The browser's history"
+    ],
+    "answer": 2,
+    "explanation": "The Resolver eventually reaches the authoritative Nameservers responsible for the domain."
+  },
+  {
+    "q": "What do authoritative Nameservers provide to the Resolver?",
+    "options": [
+      "A new domain registration",
+      "The website's application code",
+      "A renewal reminder",
+      "The actual DNS information requested"
+    ],
+    "answer": 3,
+    "explanation": "Authoritative Nameservers provide the actual DNS information the Resolver requested."
+  },
+  {
+    "q": "Why do many DNS providers assign multiple Nameservers?",
+    "options": [
+      "To improve availability and reliability",
+      "To register the domain multiple times",
+      "To host multiple copies of the website code",
+      "To avoid needing DNS Records"
+    ],
+    "answer": 0,
+    "explanation": "Multiple Nameservers are assigned to improve availability and reliability."
+  },
+  {
+    "q": "What is DNS Delegation according to the article?",
+    "options": [
+      "Transferring a domain between registrars",
+      "Assigning responsibility for a domain or subdomain to specific authoritative Nameservers",
+      "Deploying a website to a Hosting Provider",
+      "Renewing a domain registration"
+    ],
+    "answer": 1,
+    "explanation": "DNS Delegation assigns responsibility for a domain or subdomain to specific authoritative Nameservers."
+  },
+  {
+    "q": "How is the DNS system organized, according to the delegation section?",
+    "options": [
+      "As a single server for all domains",
+      "By Hosting Provider only",
+      "Into a hierarchy of zones",
+      "By domain price"
+    ],
+    "answer": 2,
+    "explanation": "The article says the DNS system is organized into a hierarchy of zones."
+  },
+  {
+    "q": "When resolving example.com, where does the Root Server direct the Resolver?",
+    "options": [
+      "Directly to the website's files",
+      "To the domain registrar's dashboard",
+      "To an MX record",
+      "To the .com TLD Nameservers"
+    ],
+    "answer": 3,
+    "explanation": "The Root Server directs the Resolver to the .com TLD Nameservers."
+  },
+  {
+    "q": "Where do you go to update the Nameservers in the Hostinger and Cloudflare example?",
+    "options": [
+      "To your domain settings at Hostinger",
+      "To the Cloudflare DNS Records table only",
+      "To the website's source code",
+      "To a Root DNS Server"
+    ],
+    "answer": 0,
+    "explanation": "You update Nameservers in the domain settings at Hostinger, the registrar."
+  },
+  {
+    "q": "What exactly do you replace in the Nameservers section at Hostinger?",
+    "options": [
+      "The domain name with a new one",
+      "The existing Nameservers with the ones provided by Cloudflare",
+      "The A records with MX records",
+      "The registration period with a longer one"
+    ],
+    "answer": 1,
+    "explanation": "You replace the existing Nameservers with the ones Cloudflare provided."
+  },
+  {
+    "q": "What does updating Nameservers at the registrar accomplish, in the article's words?",
+    "options": [
+      "It transfers the registration to Cloudflare",
+      "It deploys the website",
+      "It updates the domain's delegation through the registrar",
+      "It creates glue records automatically in every case"
+    ],
+    "answer": 2,
+    "explanation": "Updating Nameservers updates the domain's delegation through the registrar."
+  },
+  {
+    "q": "After the Nameserver change becomes active, what does Cloudflare become?",
+    "options": [
+      "The Domain Registrar",
+      "The Hosting Provider",
+      "A Root DNS Server",
+      "The authoritative DNS Provider for the domain"
+    ],
+    "answer": 3,
+    "explanation": "Once active, Cloudflare becomes the authoritative DNS Provider for the domain."
+  },
+  {
+    "q": "In the glue example table, what record is shown?",
+    "options": [
+      "example.com as an NS record with value 192.0.2.10",
+      "ns1.example.com as an MX record",
+      "ns1.example.com as an A record with value 192.0.2.10",
+      "@ as a TXT record with value 192.0.2.10"
+    ],
+    "answer": 2,
+    "explanation": "The example shows ns1.example.com with an A record value of 192.0.2.10."
+  },
+  {
+    "q": "How does a Glue Record help the Resolver?",
+    "options": [
+      "It registers the domain for the Resolver",
+      "It replaces all NS Records",
+      "It hosts the website for the Resolver",
+      "It lets the Resolver find the Nameserver's IP address and continue the lookup"
+    ],
+    "answer": 3,
+    "explanation": "Glue lets Resolvers find the Nameserver's IP address and continue the lookup process."
+  },
+  {
+    "q": "When are Glue Records usually needed?",
+    "options": [
+      "When the Nameserver hostname is inside the domain it serves",
+      "For every external Nameserver",
+      "Only when adding TXT records",
+      "Only during domain renewal"
+    ],
+    "answer": 0,
+    "explanation": "Glue Records are usually needed when the Nameserver hostname is inside the domain it serves."
+  },
+  {
+    "q": "What does the article say about external Nameservers and glue configuration?",
+    "options": [
+      "External Nameservers always need glue records",
+      "External Nameservers usually do not need this configuration",
+      "External Nameservers cannot be authoritative",
+      "External Nameservers must use ns1.example.com"
+    ],
+    "answer": 1,
+    "explanation": "External Nameservers usually do not need glue record configuration."
+  },
+  {
+    "q": "A subdomain is delegated to its own Nameservers. Which record identifies those authoritative Nameservers?",
+    "options": [
+      "The MX Record",
+      "The TXT Record",
+      "The NS Record",
+      "The A Record for the website"
+    ],
+    "answer": 2,
+    "explanation": "NS Records identify authoritative Nameservers for a domain or delegated subdomain."
+  },
+  {
+    "q": "Which statement about NS Records is true according to the article?",
+    "options": [
+      "An NS Record contains an IP address directly",
+      "An NS Record registers the domain",
+      "An NS Record hosts the website",
+      "An NS Record contains a Nameserver hostname, and that Nameserver commonly has its own A or AAAA records"
+    ],
+    "answer": 3,
+    "explanation": "NS Records hold hostnames, while Nameservers commonly have their own A or AAAA records."
+  },
+  {
+    "q": "What is the correct order of the delegation lookup for example.com in the article?",
+    "options": [
+      "Root Server, .com TLD Nameservers, referral to example.com's authoritative Nameservers, query one of them, receive the requested record",
+      "Authoritative Nameserver, Root Server, .com TLD, then registration",
+      ".com TLD, browser, registrar, then Root Server",
+      "Query the authoritative Nameserver before any referral, then ask the Root Server"
+    ],
+    "answer": 0,
+    "explanation": "The lookup goes from Root to .com TLD to a referral, then to the authoritative Nameserver for the record."
+  },
+  {
+    "q": "Why does understanding Nameservers help developers, according to the summary?",
+    "options": [
+      "It removes the need for DNS Records",
+      "It helps connect domains to DNS Providers, configure custom domains, and troubleshoot DNS resolution problems",
+      "It makes domain registration permanent",
+      "It replaces Hosting Providers"
+    ],
+    "answer": 1,
+    "explanation": "The summary links Nameservers to connecting DNS Providers, configuring custom domains, and troubleshooting resolution."
+  }
+]

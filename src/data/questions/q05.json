@@ -1,0 +1,222 @@
+[
+  {
+    "q": "What does TTL stand for in DNS TTL?",
+    "options": [
+      "Time To Live",
+      "Time To Lookup",
+      "Transfer To Live",
+      "Total Time Limit"
+    ],
+    "answer": 0,
+    "explanation": "TTL stands for Time To Live."
+  },
+  {
+    "q": "What does a DNS TTL value define?",
+    "options": [
+      "How long a domain registration lasts",
+      "How long a DNS record can be stored in a DNS cache",
+      "How many users can visit a website",
+      "How fast a server must respond"
+    ],
+    "answer": 1,
+    "explanation": "TTL defines how long a DNS record can be stored in a DNS cache."
+  },
+  {
+    "q": "In what unit is DNS TTL usually measured?",
+    "options": [
+      "Minutes only",
+      "Days only",
+      "Seconds",
+      "Bytes"
+    ],
+    "answer": 2,
+    "explanation": "The article says TTL is usually measured in seconds."
+  },
+  {
+    "q": "In the article's example, what is the TTL of the A record for @ pointing to 192.0.2.10?",
+    "options": [
+      "300 seconds",
+      "86400 seconds",
+      "60 seconds",
+      "3600 seconds"
+    ],
+    "answer": 3,
+    "explanation": "The example table shows a TTL of 3600 for that A record."
+  },
+  {
+    "q": "What happens to the remaining TTL over time?",
+    "options": [
+      "It decreases",
+      "It increases",
+      "It stays at its starting value forever",
+      "It resets after every query"
+    ],
+    "answer": 0,
+    "explanation": "The article says the remaining TTL decreases over time."
+  },
+  {
+    "q": "What should happen after a cached record's TTL expires?",
+    "options": [
+      "It becomes permanent",
+      "It should no longer be used as a normal valid answer and updated information should be obtained when needed",
+      "Its TTL automatically becomes 86400 seconds",
+      "The domain stops existing"
+    ],
+    "answer": 1,
+    "explanation": "After expiration, the resolver needs updated information instead of reusing the record as a normal valid answer."
+  },
+  {
+    "q": "What does a high TTL mean?",
+    "options": [
+      "DNS information expires immediately",
+      "DNS queries are never cached",
+      "DNS information can stay in the cache for a longer time",
+      "DNS records change more often"
+    ],
+    "answer": 2,
+    "explanation": "A high TTL keeps DNS information cached for longer."
+  },
+  {
+    "q": "The article's high-TTL example of 86400 seconds equals how long?",
+    "options": [
+      "One hour",
+      "Five minutes",
+      "30 minutes",
+      "24 hours"
+    ],
+    "answer": 3,
+    "explanation": "The article states that 86400 seconds equals 24 hours."
+  },
+  {
+    "q": "According to the comparison table, high TTL is commonly used for what kind of records?",
+    "options": [
+      "Stable records",
+      "Frequently changing records",
+      "Records being migrated right now",
+      "Expired records"
+    ],
+    "answer": 0,
+    "explanation": "The table lists stable records as the common use for high TTL."
+  },
+  {
+    "q": "According to the comparison table, low TTL is commonly used for what kind of records?",
+    "options": [
+      "Stable records",
+      "Frequently changing records",
+      "Records that never change",
+      "Records with no TTL"
+    ],
+    "answer": 1,
+    "explanation": "The table lists frequently changing records as the common use for low TTL."
+  },
+  {
+    "q": "Which statement about choosing a TTL is true according to the article?",
+    "options": [
+      "86400 seconds is always the right choice",
+      "300 seconds is always the right choice",
+      "There is no single TTL value that works for every situation",
+      "TTL choice does not depend on record changes"
+    ],
+    "answer": 2,
+    "explanation": "The article says no single TTL works for every situation."
+  },
+  {
+    "q": "What should the right TTL mainly depend on?",
+    "options": [
+      "How many images a website has",
+      "The colour of the website",
+      "The day of the week",
+      "How often the DNS records change"
+    ],
+    "answer": 3,
+    "explanation": "The right TTL depends on how often the DNS records change."
+  },
+  {
+    "q": "In the article's update example, the domain's IP changes from 192.0.2.10 to what?",
+    "options": [
+      "192.0.2.30",
+      "192.0.2.1",
+      "192.0.2.20",
+      "10.0.2.20"
+    ],
+    "answer": 2,
+    "explanation": "The example updates the record from 192.0.2.10 to 192.0.2.20."
+  },
+  {
+    "q": "After that IP update, why might some resolvers still use 192.0.2.10?",
+    "options": [
+      "The new IP address does not exist",
+      "TTL forces them to ignore all updates forever",
+      "The A record was never changed",
+      "They may still have the previous IP address stored in their cache"
+    ],
+    "answer": 3,
+    "explanation": "Some resolvers may still have the previous IP address cached."
+  },
+  {
+    "q": "How long can those resolvers continue using the old IP value?",
+    "options": [
+      "Until its remaining TTL expires",
+      "Forever",
+      "Until the website is redesigned",
+      "For exactly one minute in all cases"
+    ],
+    "answer": 0,
+    "explanation": "They can use the old value until its remaining TTL expires."
+  },
+  {
+    "q": "After the old cached value expires, what can the resolver do?",
+    "options": [
+      "Keep using the expired value as a normal valid answer",
+      "Perform a new lookup and receive the updated IP address",
+      "Lower the domain's TTL automatically",
+      "Delete the updated record"
+    ],
+    "answer": 1,
+    "explanation": "After expiration, a new lookup can return the updated IP address."
+  },
+  {
+    "q": "Which pairing correctly matches TTL type with query frequency?",
+    "options": [
+      "High TTL: more frequent queries; low TTL: less frequent queries",
+      "Both always cause the same query frequency",
+      "High TTL: less frequent queries; low TTL: more frequent queries",
+      "Low TTL: no queries ever"
+    ],
+    "answer": 2,
+    "explanation": "The comparison table pairs high TTL with less frequent queries and low TTL with more frequent queries."
+  },
+  {
+    "q": "Which statement is true?",
+    "options": [
+      "A low TTL keeps information cached longer than a high TTL",
+      "A high TTL makes record updates reach cached users sooner",
+      "TTL has no effect on caching",
+      "A low TTL lets cached information expire sooner, while a high TTL keeps it cached longer"
+    ],
+    "answer": 3,
+    "explanation": "Low TTL expires sooner and high TTL keeps information cached longer."
+  },
+  {
+    "q": "A resolver's cached record has expired and a new query arrives; what is the expected cause-and-effect outcome?",
+    "options": [
+      "The resolver needs updated information rather than reusing the expired record as a normal valid answer",
+      "The expired record becomes permanent",
+      "The TTL resets to 86400 seconds automatically",
+      "The query must be ignored"
+    ],
+    "answer": 0,
+    "explanation": "Expiration means the cached record should be refreshed when another query requires it."
+  },
+  {
+    "q": "Which is NOT listed as a benefit of understanding DNS TTL?",
+    "options": [
+      "Managing DNS caching",
+      "Guaranteeing every user sees a change at exactly the same moment",
+      "Planning server migrations",
+      "Understanding why DNS changes may not appear immediately"
+    ],
+    "answer": 1,
+    "explanation": "Understanding TTL helps with caching, migrations, and delayed visibility, not simultaneous visibility for everyone."
+  }
+]

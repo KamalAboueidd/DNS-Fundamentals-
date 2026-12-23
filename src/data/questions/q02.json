@@ -1,0 +1,222 @@
+[
+  {
+    "q": "What is a DNS Lookup?",
+    "options": [
+      "The process of finding the DNS record related to a domain name",
+      "Typing a domain name only",
+      "Connecting to a website without any record",
+      "Storing records forever"
+    ],
+    "answer": 0,
+    "explanation": "A DNS lookup is the process of finding the DNS record related to a domain name."
+  },
+  {
+    "q": "When you visit google.com, what does your device need to find?",
+    "options": [
+      "A new domain name",
+      "The correct IP address to connect to the website",
+      "The mail server only",
+      "A different extension"
+    ],
+    "answer": 1,
+    "explanation": "The device needs the correct IP address to connect to google.com."
+  },
+  {
+    "q": "What is a DNS Resolver?",
+    "options": [
+      "A server that stores actual records for one domain",
+      "The top of the DNS hierarchy",
+      "A server that receives DNS queries from your device and works to find the requested DNS information",
+      "A cache that never expires"
+    ],
+    "answer": 2,
+    "explanation": "A resolver receives queries from the device and works to find the requested DNS information."
+  },
+  {
+    "q": "When you enter a domain name, where does your device send a DNS query if needed?",
+    "options": [
+      "Directly to the website content",
+      "To a TLD server first always",
+      "To the authoritative server first always",
+      "To a DNS Resolver"
+    ],
+    "answer": 3,
+    "explanation": "The device sends a DNS query to a resolver."
+  },
+  {
+    "q": "Where are Root DNS Servers in the DNS hierarchy?",
+    "options": [
+      "At the top",
+      "Below authoritative servers",
+      "Inside the browser only",
+      "Responsible for one domain's records"
+    ],
+    "answer": 0,
+    "explanation": "Root DNS servers are at the top of the DNS hierarchy."
+  },
+  {
+    "q": "What do Root DNS Servers usually do instead of providing the final IP address?",
+    "options": [
+      "Return the actual A record",
+      "Direct the resolver to the correct TLD DNS Servers",
+      "Cache the answer forever",
+      "Connect the browser to the website"
+    ],
+    "answer": 1,
+    "explanation": "Root servers direct the resolver to the correct TLD DNS servers."
+  },
+  {
+    "q": "For example.com, where does the Root Server direct the resolver?",
+    "options": [
+      "To the mail servers for example.com",
+      "Straight to the website content",
+      "To the DNS servers responsible for the .com extension",
+      "To the device's local cache"
+    ],
+    "answer": 2,
+    "explanation": "For example.com, the root directs the resolver to servers responsible for .com."
+  },
+  {
+    "q": "What does TLD stand for in TLD DNS Servers?",
+    "options": [
+      "Time To Live Domain",
+      "Transfer Lookup Directory",
+      "Top Local Device",
+      "Top-Level Domain"
+    ],
+    "answer": 3,
+    "explanation": "TLD stands for Top-Level Domain."
+  },
+  {
+    "q": "When the resolver reaches the authoritative server, what can it get?",
+    "options": [
+      "The requested DNS record",
+      "Directions to a TLD server",
+      "A cached answer from the device",
+      "The website's content"
+    ],
+    "answer": 0,
+    "explanation": "At the authoritative server, the resolver can get the requested DNS record."
+  },
+  {
+    "q": "To whom does the authoritative server return the answer?",
+    "options": [
+      "Directly as website content to the browser",
+      "To the resolver",
+      "To the root server",
+      "To the TLD server"
+    ],
+    "answer": 1,
+    "explanation": "The authoritative server returns the answer to the resolver."
+  },
+  {
+    "q": "In the complete process for example.com, what happens first?",
+    "options": [
+      "The resolver asks a root server",
+      "The TLD server directs the resolver",
+      "Your device checks its local DNS cache",
+      "The browser connects to the website server"
+    ],
+    "answer": 2,
+    "explanation": "The device first checks its local DNS cache."
+  },
+  {
+    "q": "If the answer is not in the device's local cache, what happens next?",
+    "options": [
+      "The browser connects without an IP",
+      "The authoritative server contacts the device",
+      "The root server returns the final IP",
+      "Your device sends a query to a DNS Resolver"
+    ],
+    "answer": 3,
+    "explanation": "Next, the device sends a query to a DNS resolver."
+  },
+  {
+    "q": "What is the final step in the complete lookup process?",
+    "options": [
+      "Your device checks its local cache",
+      "The root directs to TLD",
+      "Your browser uses the returned IP address to connect to the website's server",
+      "The resolver checks its cache"
+    ],
+    "answer": 2,
+    "explanation": "Finally, the browser uses the returned IP address to connect to the website's server."
+  },
+  {
+    "q": "Which ordering is correct for the full uncached process?",
+    "options": [
+      "Root, device cache, authoritative, TLD, resolver cache",
+      "Authoritative, TLD, root, resolver cache, device cache",
+      "TLD, root, device cache, authoritative, resolver cache",
+      "Device cache, resolver cache, root, TLD, authoritative"
+    ],
+    "answer": 3,
+    "explanation": "The full process checks caches before root, TLD, then authoritative servers."
+  },
+  {
+    "q": "Does every DNS lookup need to contact all the servers in the full process?",
+    "options": [
+      "No, a cached answer can be returned without repeating the full process",
+      "Yes, root and TLD are always contacted",
+      "Yes, authoritative is always contacted",
+      "No, because no servers are ever contacted"
+    ],
+    "answer": 0,
+    "explanation": "Not every lookup contacts all servers if the answer is already cached."
+  },
+  {
+    "q": "A resolver has a recent cached answer. What is the expected path?",
+    "options": [
+      "It must ask root, then TLD, then authoritative",
+      "It can return the stored result instead of repeating the full lookup",
+      "It must ask the browser for the IP",
+      "It waits until records are stored forever"
+    ],
+    "answer": 1,
+    "explanation": "A cached result can be returned instead of repeating the full lookup."
+  },
+  {
+    "q": "In the summary table, what is the TLD DNS Server's main responsibility?",
+    "options": [
+      "Directs queries to TLD servers",
+      "Stores results temporarily",
+      "Directs queries to authoritative servers",
+      "Returns actual records"
+    ],
+    "answer": 2,
+    "explanation": "The summary says TLD servers direct queries to authoritative servers."
+  },
+  {
+    "q": "In the summary table, what is the Authoritative DNS Server's main responsibility?",
+    "options": [
+      "Directs queries to TLD servers",
+      "Stores results temporarily",
+      "Receives the device's first query",
+      "Returns the actual DNS records"
+    ],
+    "answer": 3,
+    "explanation": "The summary says authoritative servers return the actual DNS records."
+  },
+  {
+    "q": "What did the previous article cover, according to this article's opening?",
+    "options": [
+      "What DNS is and why we need it",
+      "IP addresses including public and private",
+      "Only DNS record types",
+      "Only TTL"
+    ],
+    "answer": 0,
+    "explanation": "The previous article covered what DNS is and why we need it."
+  },
+  {
+    "q": "What will the next article explore?",
+    "options": [
+      "How DNS Lookup Works",
+      "IP Addresses, including IPv4, IPv6, Public IP, and Private IP",
+      "Only mail servers",
+      "Only domain extensions"
+    ],
+    "answer": 1,
+    "explanation": "The next article will explore IP addresses including IPv4, IPv6, public IP, and private IP."
+  }
+]
